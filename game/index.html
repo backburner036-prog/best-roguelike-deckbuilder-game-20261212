@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wayang Deck — 44 Cards, 3 Dalang Archetypes, One Gunungan Run</title>
+<style>
+  html,body{margin:0;padding:0;background:#160a28;min-height:100vh;display:flex;flex-direction:column;
+    align-items:center;justify-content:center;font-family:Georgia,"Times New Roman",serif;color:#fff3d6}
+  #game{width:min(1280px,100vw);height:auto;aspect-ratio:1280/720;display:block;border-radius:14px;
+    box-shadow:0 24px 70px rgba(0,0,0,.65),0 0 0 2px rgba(255,209,102,.35);touch-action:none;cursor:pointer}
+  #caption{max-width:1280px;padding:10px 18px 16px;text-align:center;font-size:15px;line-height:1.45;color:#d9c8a8}
+  #caption strong{color:#ffe9b0}
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="Wayang Deck roguelike deckbuilder game"></canvas>
+<div id="caption">
+  <strong>Wayang Deck — Dalang's Run.</strong> A complete roguelike deckbuilder behind the kelir screen:
+  pick one of 3 dalang archetypes, climb a branching 15-floor map of fights, elites, rests, shops and events,
+  draft from 44 cards, collect 10 relics, and face the Gunungan boss. Play cards in Lakon order —
+  Opener, War, Closer — to build the Lakon Chain multiplier. Click cards or press 1–9, E ends the turn, M views the map.
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
