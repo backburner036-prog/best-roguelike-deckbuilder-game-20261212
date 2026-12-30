@@ -1,8 +1,6 @@
-# best-roguelike-deckbuilder-game-20261212
+# Wayang Deck — 44 Cards, 3 Dalang Archetypes, One Gunungan Run
 
-[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
-[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/backburner036-prog/best-roguelike-deckbuilder-game-20261212/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
-[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/backburner036-prog/best-roguelike-deckbuilder-game-20261212/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **Wayang Deck — 44 Cards, 3 Dalang Archetypes, One Gunungan Run.**
 A complete original roguelike deckbuilder behind the kelir shadow screen.
@@ -45,12 +43,6 @@ python3 -m http.server 8000 --directory game
 # then open http://127.0.0.1:8000/ in desktop Chrome
 ```
 
-Or hand the entry in exactly as the grader does:
-
-```sh
-MAKEFUN_OUTPUT_DIR=/tmp/wayang-deck-output node main.ts
-```
-
 ## Source layout
 
 - `game/index.html` — page shell and caption, loads the game module.
@@ -61,5 +53,7 @@ MAKEFUN_OUTPUT_DIR=/tmp/wayang-deck-output node main.ts
 - `game/src/render.js` — kelir stage, wayang silhouettes, cards, HUD, map.
 - `game/src/main.js` — run/combat state, Lakon Chain, draft/shop/events,
   deterministic `?shot=` screenshot hooks and the autotest hook.
-- `main.ts` — Node 22 entrypoint; copies `game/` + `screenshots/` and
-  writes `dossier.json` with the kit library in `vendor/makefun-game.ts`.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
