@@ -1,5 +1,7 @@
 # Wayang Deck — 44 Cards, 3 Dalang Archetypes, One Gunungan Run
 
+Docs: [FAQ](FAQ.md) · [AGENTS.md](AGENTS.md) · [CHANGELOG](CHANGELOG.md)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 **Wayang Deck — 44 Cards, 3 Dalang Archetypes, One Gunungan Run.**
